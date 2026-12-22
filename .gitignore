@@ -1,0 +1,8 @@
+# Private notes, never published
+*.private.md
+
+# Secrets
+.env
+
+# BOE and BOCM download cache
+data/raw/
